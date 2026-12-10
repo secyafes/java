@@ -1,5 +1,5 @@
-# Öğrenmeniz gereken kelimeler:
-
+# 1. Gün
+### Öğrenmeniz gereken kelimeler:
 - **public**
 - **private**
 - **protected**
