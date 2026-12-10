@@ -14,15 +14,15 @@ import org.springframework.web.bind.annotation.RequestParam;
 
 public class HomeController2 {
     @GetMapping("/home")
-    public String homeMethod() {
+    public String HomeMethod() {
         return "Hello Home Page!";
     }
     @GetMapping("/about")
-    public String aboutMethod() {
+    public String AboutMethod() {
         return "Hello About Page!";
     }
     @GetMapping("/health") 
-    public Map<String, Object> healthMethod() {
+    public Map<String, Object> HealthMethod() {
         return Map.of(
             "success", true,
             "status", "online",

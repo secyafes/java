@@ -8,15 +8,15 @@ import java.util.Map;
 
 public class HomeController {
 @GetMapping("/home")
-    public String home() {
+    public String Home() {
         return "Hello Java!";
     }
     @GetMapping("/about")
-    public String about() {
+    public String About() {
         return "My first Java REST API";
     }
     @GetMapping("/health")
-    public Map<String, Object> health() {
+    public Map<String, Object> Health() {
         return Map.of(
         "success", true,
         "status", "online",
